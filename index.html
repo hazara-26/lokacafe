@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOKA Artisan Coffee | Specialty Coffee in Kompally, Hyderabad</title>
+  <meta name="description" content="LOKA Artisan Coffee – Specialty coffee serving now in Kompally, Hyderabad. 11 AM – 11 PM." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-circle">LOKA</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+      <button class="nav-cta" onclick="document.getElementById('visit').scrollIntoView({behavior:'smooth'})">Visit Us</button>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Specialty Coffee · Kompally</p>
+      <h1 class="hero-title">LOKA</h1>
+      <p class="hero-subtitle">Artisan Coffee</p>
+      <p class="hero-tagline">Where every cup tells a story</p>
+      <div class="hero-meta">
+        <span>11:00 AM – 11:00 PM</span>
+        <span class="dot">•</span>
+        <span>Kompally, Hyderabad</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn btn-primary">Explore Gallery</a>
+        <a href="#visit" class="btn btn-outline">Find Us</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Story -->
+  <section class="section story" id="story">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Our Story</p>
+        <h2>Crafted with Intention</h2>
+        <p class="lead">LOKA Artisan Coffee is a specialty coffee experience rooted in Kompally. We source, roast, and serve with care — creating moments that linger long after the last sip.</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-card">
+          <div class="story-icon">☕</div>
+          <h3>Specialty Focus</h3>
+          <p>Single-origin and carefully selected blends, prepared with precision.</p>
+        </div>
+        <div class="story-card">
+          <div class="story-icon">🌿</div>
+          <h3>Thoughtful Space</h3>
+          <p>Warm lighting, quiet corners, and a calm atmosphere for conversation or focus.</p>
+        </div>
+        <div class="story-card">
+          <div class="story-icon">🤝</div>
+          <h3>Community</h3>
+          <p>Sunday brew sessions, tasting events, and a space that feels like home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Gallery -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Moments</p>
+        <h2>The LOKA Experience</h2>
+        <p class="lead">Hover over any card to flip it — discover stories, reviews, and the craft behind every cup.</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Cards injected by JS for cleaner structure -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Highlights -->
+  <section class="section menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">From the Bar</p>
+        <h2>Signature Sips</h2>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-visual">
+            <div class="menu-img-placeholder" style="background: linear-gradient(135deg, #3d2b1f, #1a120b);">
+              <span>Mulberry</span>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Mulberry Cold Brew</h3>
+            <p>Slow-steeped cold brew finished with mulberry notes. Bright, refreshing, unforgettable.</p>
+            <span class="price">₹280</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-visual">
+            <div class="menu-img-placeholder" style="background: linear-gradient(135deg, #2c2118, #0f0a07);">
+              <span>Espresso</span>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Classic Espresso</h3>
+            <p>Balanced, chocolatey, and clean. The foundation of every great drink we make.</p>
+            <span class="price">₹180</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-visual">
+            <div class="menu-img-placeholder" style="background: linear-gradient(135deg, #4a3728, #1f140c);">
+              <span>Filter</span>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Pour Over</h3>
+            <p>Manual brew that highlights origin character. Ask us what’s on rotation.</p>
+            <span class="price">₹220</span>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-visual">
+            <div class="menu-img-placeholder" style="background: linear-gradient(135deg, #3a2a1e, #15100a);">
+              <span>Matcha</span>
+            </div>
+          </div>
+          <div class="menu-info">
+            <h3>Ceremonial Matcha</h3>
+            <p>Stone-ground matcha prepared traditionally. Vibrant and calming.</p>
+            <span class="price">₹320</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">What People Say</p>
+        <h2>Guest Stories</h2>
+      </div>
+      <div class="reviews-slider">
+        <div class="review-card active">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">“The cold brew here is next level. Quiet space, beautiful cups, and the staff actually care about the coffee.”</p>
+          <p class="reviewer">— Ananya R.</p>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">“Came for the specialty coffee, stayed for the vibe. Perfect place to work or just slow down.”</p>
+          <p class="reviewer">— Karthik M.</p>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">“Sunday brew tasting was such a treat. Learned so much and left with a new favourite origin.”</p>
+          <p class="reviewer">— Priya S.</p>
+        </div>
+      </div>
+      <div class="slider-dots">
+        <button class="dot active" data-index="0"></button>
+        <button class="dot" data-index="1"></button>
+        <button class="dot" data-index="2"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit / Contact -->
+  <section class="section visit" id="visit">
+    <div class="container">
+      <div class="visit-grid">
+        <div class="visit-info">
+          <p class="eyebrow">Find Us</p>
+          <h2>Visit LOKA</h2>
+          <div class="info-block">
+            <h4>Hours</h4>
+            <p>Every day · 11:00 AM – 11:00 PM</p>
+          </div>
+          <div class="info-block">
+            <h4>Location</h4>
+            <p>Kompally, Hyderabad</p>
+            <a href="https://maps.app.goo.gl/BUmCn234gVMYimaN6" target="_blank" rel="noopener" class="map-link">Open in Google Maps →</a>
+          </div>
+          <div class="info-block">
+            <h4>Connect</h4>
+            <p>Instagram · <a href="https://www.instagram.com/lokacoffee.in" target="_blank" rel="noopener">@lokacoffee.in</a></p>
+          </div>
+        </div>
+        <div class="visit-card">
+          <div class="visit-card-inner">
+            <h3>Plan Your Visit</h3>
+            <p>Whether it’s your first pour-over or a Sunday tasting, we’d love to serve you.</p>
+            <a href="https://www.instagram.com/lokacoffee.in" target="_blank" class="btn btn-primary">Message on Instagram</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-circle small">LOKA</span>
+          <p>Artisan Coffee · Kompally</p>
+        </div>
+        <p class="copyright">© 2025 LOKA Artisan Coffee. Crafted with care.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
